@@ -27,10 +27,16 @@ script/setup
 ```
 gigaam-v2-ctc
 gigaam-v2-rnnt
-gigaam-v3-ctc                 # теперь это база, int8 - 220 мб, full - 865мб
+gigaam-v3-ctc                 # int8 - 220 мб, full - 865мб
 gigaam-v3-rnnt
-gigaam-v3-e2e-ctc             # e2e модели с пунктуацией
+gigaam-v3-e2e-ctc
 gigaam-v3-e2e-rnnt
+gigaam-v4-ctc                 # теперь это база, int8 - 240 мб
+gigaam-v4-rnnt
+gigaam-v4-e2e-ctc             # e2e модели с пунктуацией
+gigaam-v4-e2e-rnnt
+gigaam-multilingual-v2-rnnt   # "ru", "en", "fr", "es", "ka", "hy", "ro", "de", "it", "nl", "pl", "pt"
+gigaam-multilingual-v2-e2e-rnnt 
 alphacep/vosk-model-ru        # int8 - 70мб, full - 260мб, ещё быстрее но WER хуже
 alphacep/vosk-model-small-ru  # 25мб/90мб, в аддоне HA исользуется v0.22, здесь v0.54
 nemo-fastconformer-ru-ctc
